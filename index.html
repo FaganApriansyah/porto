@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Pribadi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --color-dark: #061E29;
+      --color-primary: #1D546D;
+      --color-accent: #5F9598;
+      --color-light: #F3F4F4;
+    }
+  </style>
+</head>
+<body class="bg-[var(--color-light)] text-[var(--color-dark)]">
+
+  <!-- Navbar -->
+  <nav class="bg-[var(--color-dark)] text-[var(--color-light)] px-6 py-4 shadow-md fixed w-full z-10">
+    <div class="container mx-auto flex justify-between items-center">
+      <a href="#" class="font-bold text-xl">Fagan Apriansyah Achmad Radela</a>
+      <div class="space-x-6">
+        <a href="#about" class="hover:text-[var(--color-accent)]">Tentang</a>
+        <a href="#projects" class="hover:text-[var(--color-accent)]">Proyek</a>
+        <a href="#contact" class="hover:text-[var(--color-accent)]">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero" class="pt-24 pb-32 text-center">
+    <h1 class="text-4xl font-bold text-[var(--color-primary)]">Halo, Saya Fagan Aprianyah Achmad Radela</h1>
+    <p class="mt-4 text-lg text-[var(--color-dark)]">
+      Saya seorang siswa SMK Telkom Malang yang mencintai UI/UX
+    </p>
+    <a href="#projects" class="mt-6 inline-block bg-[var(--color-accent)] text-[var(--color-dark)] px-6 py-2 rounded-lg font-semibold hover:bg-[var(--color-primary)] transition">
+      Lihat P  royek Saya
+    </a>
+  </section>
+
+  <!-- Tentang Saya -->
+  <section id="about" class="container mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-[var(--color-primary)]">Tentang Saya</h2>
+    <p class="mt-4 text-[var(--color-dark)] leading-relaxed">
+      Saya laki - lakki sejati yang tampan.
+    </p>
+  </section>
+
+  <!-- Proyek -->
+  <section id="projects" class="bg-[var(--color-light)] py-16">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-[var(--color-primary)] text-center">Proyek Saya</h2>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Contoh kartu proyek -->
+        <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition">
+          <h3 class="text-xl font-semibold text-[var(--color-dark)]">Project 1</h3>
+          <p class="text-[var(--color-dark)] mt-2">Deskripsi singkat proyek yang pernah saya buat.</p>
+          <a href="#" class="text-[var(--color-primary)] font-semibold mt-4 inline-block">Lihat detail →</a>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition">
+          <h3 class="text-xl font-semibold text-[var(--color-dark)]">Project 2</h3>
+          <p class="text-[var(--color-dark)] mt-2">Deskripsi singkat proyek lainnya.</p>
+          <a href="#" class="text-[var(--color-primary)] font-semibold mt-4 inline-block">Lihat detail →</a>
+        </div>
+        <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition">
+          <h3 class="text-xl font-semibold text-[var(--color-dark)]">Project 3</h3>
+          <p class="text-[var(--color-dark)] mt-2">Deskripsi singkat proyek ketiga.</p>
+          <a href="#" class="text-[var(--color-primary)] font-semibold mt-4 inline-block">Lihat detail →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="contact" class="container mx-auto px-6 py-16">
+    <h2 class="text-3xl font-bold text-[var(--color-primary)] text-center">Kontak Saya</h2>
+    <form class="mt-8 max-w-xl mx-auto space-y-6">
+      <input type="text" placeholder="Nama" class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]">
+      <input type="email" placeholder="Email" class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]">
+      <textarea placeholder="Pesan" class="w-full border border-gray-300 rounded-md px-4 py-2 h-32 focus:outline-none focus:ring-2 focus:ring-[var(--color-accent)]"></textarea>
+      <button class="w-full bg-[var(--color-primary)] text-[var(--color-light)] px-4 py-2 rounded-lg font-semibold hover:bg-[var(--color-accent)] transition">
+        Kirim Pesan
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--color-dark)] text-[var(--color-light)] text-center py-6">
+    <p>&copy; 2025 Nama Kamu. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
